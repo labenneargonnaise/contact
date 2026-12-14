@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="La Benne Argonnaise, transport de marchandises et location de bennes en Argonne. Contact : 06 78 95 13 99.">
+<title>La Benne Argonnaise — Transport & location de bennes</title>
+<style>
+:root{--orange:#eb500c;--orange-dark:#bd3b00;--ink:#191a1c;--muted:#626569;--line:#e6e5e2;--paper:#f7f6f3;--hero-photo:none; /* Pour ajouter une photo : remplacer none par url('fond.jpg') */}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #e95b18;outline-offset:4px}h1,h2,h3,p{margin:0}button{border:0}.wrap{max-width:1180px;width:calc(100% - 64px);margin:auto}.eyebrow{font-size:.73rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--orange-dark);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';height:2px;width:27px;background:var(--orange)}
+header{position:sticky;top:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);z-index:10}.header{min-height:108px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:16px;min-width:0}.brand-logo{position:relative;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:8px 4px 10px 34px;line-height:.9;white-space:nowrap;min-width:320px;isolation:isolate}.brand-swoosh{position:absolute;left:0;top:8px;width:124px;height:58px;border:4px solid var(--orange);border-right-color:transparent;border-bottom-color:transparent;border-radius:76% 70% 0 72%;transform:rotate(-11deg);z-index:-1}.brand-sarl{position:absolute;top:0;left:178px;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;letter-spacing:.03em;color:#303030}.brand-main{display:flex;flex-direction:column;align-items:flex-start;transform:skewX(-12deg)}.brand-line1,.brand-line2{display:block;font-family:Arial Black,Arial,Helvetica,sans-serif;font-weight:1000;letter-spacing:-.06em;text-rendering:geometricPrecision}.brand-line1{font-size:43px;color:var(--orange);line-height:.88}.brand-line2{font-size:42px;color:var(--ink);line-height:.92}.brand-tag{display:block;font-family:'Brush Script MT','Segoe Script','Lucida Handwriting',cursive;font-size:23px;font-weight:700;color:#1d1d1d;margin-top:3px;margin-left:44px;position:relative}.brand-tag:after{content:'';position:absolute;left:-4px;right:-10px;bottom:-7px;height:3px;background:var(--orange);border-radius:10px;transform:skewX(-15deg) rotate(-1deg)}.brand-link{text-decoration:none;color:inherit}nav{display:flex;gap:27px;align-items:center;font-size:.9rem;font-weight:700}nav a:hover{color:var(--orange-dark)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:7px;min-height:48px;padding:12px 20px;font-weight:800;font-size:.91rem;transition:background .2s,transform .2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--orange);color:white}.primary:hover{background:var(--orange-dark)}.secondary{background:white;border:1px solid #d6d6d3;color:var(--ink)}.secondary:hover{background:var(--paper)}.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}.btn .ico{width:19px;height:19px}
+.hero{padding:55px 0 34px}.hero-layout{display:grid;grid-template-columns:1fr .95fr;gap:44px;align-items:stretch}.hero-copy{padding:45px 0 42px}.hero h1{font-size:clamp(2.65rem,5vw,4.65rem);letter-spacing:-.065em;line-height:1.02;margin:22px 0 24px;font-weight:900}.hero h1 span{color:var(--orange-dark)}.hero p{font-size:1.08rem;color:var(--muted);max-width:530px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-photo{min-height:375px;border-radius:14px;position:relative;overflow:hidden;background-image:var(--hero-photo),linear-gradient(145deg,#f6f5f2,#eae8e3);background-size:cover;background-position:center;border:1px solid var(--line);display:flex;align-items:flex-end}.hero-photo:before{content:'';position:absolute;width:420px;height:420px;right:-170px;top:-150px;border:1px solid #bdbab1;transform:rotate(-32deg);border-radius:45px;opacity:.38}.hero-photo:after{content:'';position:absolute;right:0;bottom:0;background:var(--orange);width:12px;height:100%}.photo-note{position:relative;z-index:1;background:#fff;border-radius:7px;padding:15px 20px;margin:20px;box-shadow:0 6px 24px #0000000c;font-size:.82rem;font-weight:700}.photo-note small{display:block;color:var(--muted);font-weight:400}.benefits{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.benefit{padding:20px 10px;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:700;font-size:.9rem}.benefit+.benefit{border-left:1px solid var(--line)}.benefit .ico{color:var(--orange-dark)}
+section.content{padding:65px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:26px}.section-head h2,.about h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.045em;margin-top:11px}.section-head>p{max-width:380px;color:var(--muted)}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{border:1px solid var(--line);border-radius:11px;padding:27px;display:flex;flex-direction:column;gap:13px;background:#fff;transition:border-color .2s,box-shadow .2s}.service:hover{border-color:var(--orange);box-shadow:0 8px 30px #22222208}.service .ico{width:36px;height:36px;color:var(--orange-dark)}.service h3{font-size:1.18rem;line-height:1.25}.service p{color:var(--muted);font-size:.94rem}.service button{background:none;color:var(--orange-dark);padding:0;text-align:left;font-weight:800;margin-top:auto;padding-top:10px;align-self:start}.extra{margin-top:22px;padding:20px 23px;background:var(--paper);border-radius:8px;color:var(--muted);font-size:.91rem}.extra strong{color:var(--ink)}.about{background:var(--paper);border-block:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;align-items:center}.about p{margin-top:18px;color:var(--muted)}.about .actions{margin-top:22px}.about-card{background:white;border:1px solid var(--line);border-radius:10px;padding:28px}.about-card div{padding:15px 0;display:flex;align-items:center;gap:15px}.about-card div+div{border-top:1px solid var(--line)}.about-card .ico{color:var(--orange-dark)}.about-card strong{display:block}.about-card small{display:block;color:var(--muted)}.callout{margin:50px auto;background:var(--orange);color:#fff;border-radius:12px;padding:34px 40px;display:flex;gap:24px;align-items:center;justify-content:space-between}.callout h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.035em}.callout p{margin-top:7px;color:white}.callout .btn{color:var(--orange-dark);background:white;white-space:nowrap}.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.83rem}.footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.text-button{padding:0;background:none;color:var(--ink);font-weight:700}
+dialog{border:1px solid var(--line);border-radius:15px;padding:0;width:min(480px,calc(100% - 28px));max-height:90vh;color:var(--ink);box-shadow:0 25px 100px #0003}dialog::backdrop{background:#15151588;backdrop-filter:blur(4px)}.modal{padding:27px}.modal-top{display:flex;justify-content:space-between;align-items:start;gap:12px}.modal h2{font-size:1.8rem;letter-spacing:-.04em;margin:8px 0}.close{height:36px;width:36px;border-radius:50%;background:var(--paper);font-size:24px;line-height:1}.modal p{color:var(--muted);font-size:.94rem}.contact-line{padding:15px 0;border-bottom:1px solid var(--line)}.contact-line small{display:block;color:var(--muted);font-size:.77rem}.contact-line a{font-size:1.5rem;color:var(--orange-dark);font-weight:900}.modal .actions{margin-top:22px}.feedback{min-height:23px;margin-top:9px;font-size:.8rem;color:var(--orange-dark)}.legal{margin-top:16px;font-size:.85rem;color:var(--muted)}.legal summary{font-weight:700;color:var(--ink);cursor:pointer}.legal p{margin-top:9px;font-size:.83rem}.legal a{text-decoration:underline}
+@media(max-width:850px){.wrap{width:calc(100% - 38px)}nav{gap:15px}nav a{display:none}.header{min-height:91px}.hero{padding-top:25px}.hero-layout{grid-template-columns:1fr;gap:14px}.hero-copy{padding:23px 0 12px}.hero-photo{min-height:260px}.services{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head>p{margin-top:12px}.about-grid{grid-template-columns:1fr;gap:25px}.benefit{font-size:.8rem}.callout{padding:26px}.brand-logo{min-width:270px;padding:6px 2px 9px 28px}.brand-swoosh{width:104px;height:48px;top:10px;border-width:3px}.brand-sarl{left:150px;font-size:12px}.brand-line1{font-size:35px}.brand-line2{font-size:34px}.brand-tag{font-size:20px;margin-left:36px}}
+@media(max-width:520px){.header{gap:7px;align-items:flex-start;padding:12px 0}.brand-logo{min-width:auto;padding:4px 0 7px 18px}.brand-swoosh{width:76px;height:34px;top:9px;border-width:3px}.brand-sarl{left:98px;font-size:11px}.brand-line1{font-size:24px}.brand-line2{font-size:23px}.brand-tag{font-size:15px;margin-left:22px}.header .btn{min-height:40px;padding:8px 12px;font-size:.8rem}.header .btn .ico{display:none}.hero h1{font-size:2.8rem}.hero-photo{min-height:220px}.benefits{grid-template-columns:1fr}.benefit{justify-content:start;padding:12px 5px}.benefit+.benefit{border-left:none;border-top:1px solid var(--line)}.services{grid-template-columns:1fr}.service{padding:22px}.callout{flex-direction:column;align-items:start;margin:35px auto}.section.content{padding:40px 0}.modal{padding:22px}.actions .btn{font-size:.85rem}.footer .wrap{display:block}.footer button{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Fenêtre de contact : fond noir et contraste renforcé. */
+:root{color-scheme:light}
+dialog{color-scheme:dark;background:#141414;color:#fafafa;overflow:auto;border-color:#404040}
+dialog .modal{background:#141414;color:#fafafa}
+dialog h2,dialog strong,dialog .legal summary{color:#fafafa}
+dialog p,dialog .contact-line small,dialog .legal{color:#d1d1d1}
+dialog .contact-line{border-bottom-color:#484848}
+dialog .contact-line a,dialog .eyebrow,dialog .feedback,dialog .legal a{color:#ff843e;overflow-wrap:anywhere}
+dialog .close{background:#f5f5f5;color:#191a1c;display:grid;place-items:center;flex-shrink:0}
+dialog .close:hover{background:#ddd}
+dialog .secondary{background:#fff;color:#191a1c;border:1px solid #d6d6d3}
+dialog .primary{background:#c63e05;color:#fff}
+dialog .primary:hover{background:#a83203}
+/* Prestations : quatre accès distincts vers les fiches détaillées. */
+#services .services{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+#services .service-link{position:relative;min-height:188px;padding:24px 20px;align-items:flex-start;text-align:left;border:1px solid #e6d5cb;border-top:4px solid var(--orange);cursor:pointer;transition:background .18s,border-color .18s,transform .18s,box-shadow .18s}
+#services .service-link:hover,#services .service-link[aria-expanded="true"]{background:#fff5ee;border-color:var(--orange);box-shadow:0 6px 24px #eb500c14;transform:translateY(-2px)}
+#services .service-link .ico{width:37px;height:37px}
+#services .service-link h3{margin:0;color:var(--ink);font-size:1.12rem}
+#services .service-more{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:auto;color:var(--orange-dark);font-size:.86rem;font-weight:800;gap:8px}
+#services .service-more .ico{width:19px;height:19px}
+#services .service-detail{scroll-margin-top:125px;margin-top:24px;padding:30px;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:11px;background:var(--paper)}
+#services .service-detail[hidden]{display:none}
+#services .service-detail h3{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;margin:12px 0}
+#services .service-detail p{color:var(--muted);max-width:760px}
+#services .service-detail .actions{margin-top:22px}
+@media(max-width:850px){#services .services{grid-template-columns:repeat(2,minmax(0,1fr))}#services .service-link{min-height:165px}}
+@media(max-width:520px){#services .services{gap:10px}#services .service-link{min-height:155px;padding:16px 12px;gap:10px}#services .service-link h3{font-size:1rem}#services .service-link .ico{width:30px;height:30px}#services .service-more{font-size:.76rem}#services .service-more .ico{width:16px;height:16px}#services .service-detail{padding:21px;scroll-margin-top:110px}}
+
+/* Animation d'accueil autonome : aucun fichier externe. */
+#arrival-intro[hidden]{display:none!important}
+#arrival-intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:rgba(255,255,255,.97);overflow:hidden;opacity:1;transition:opacity .28s ease;isolation:isolate;color:#191a1c;color-scheme:light}
+#arrival-intro.leaving{opacity:0;pointer-events:none}
+#arrival-intro .intro-stage{width:min(960px,100%);height:auto;overflow:visible;display:block}
+#arrival-intro .intro-controls{position:absolute;top:18px;right:20px;display:flex;gap:8px;align-items:center;z-index:2}
+#arrival-intro .intro-controls button{border:1px solid #dedbd7;background:#fff;color:#252525;border-radius:20px;padding:8px 14px;font-size:12px;font-weight:700;box-shadow:0 2px 8px #00000008}
+#arrival-intro .intro-controls button:hover{border-color:#eb500c;color:#bd3b00}
+#arrival-intro .intro-caption{position:absolute;bottom:max(28px,calc(env(safe-area-inset-bottom) + 12px));left:0;right:0;text-align:center;font-size:12px;color:#777;letter-spacing:.07em}
+#arrival-intro .intro-stage text{font-family:Arial,Helvetica,sans-serif}
+@media(max-width:520px){#arrival-intro .intro-controls{top:12px;right:12px}#arrival-intro .intro-stage{width:125%;max-width:none;transform:translateX(-1%)}#arrival-intro .intro-caption{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#arrival-intro{display:none!important}}
+
+
+/* Galerie photographique : intégrée uniquement au cadre d'accueil. */
+.hero-photo.photo-gallery{background:#242729;min-height:375px;height:100%;isolation:isolate;display:block;touch-action:pan-y}
+.photo-gallery:before,.photo-gallery:after{display:none}
+.gallery-track,.gallery-slide{position:absolute;inset:0;margin:0;overflow:hidden}
+.gallery-slide{opacity:0;visibility:hidden;transition:opacity .65s ease,visibility .65s;display:grid;place-items:center}
+.gallery-slide.is-active{opacity:1;visibility:visible;z-index:1}
+.gallery-blur{position:absolute;inset:-22px;background-size:cover;background-position:center;filter:blur(19px) brightness(.55);transform:scale(1.05)}
+.gallery-slide img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0;user-select:none;filter:none}
+.gallery-slide:after{content:'';position:absolute;inset:60% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.78));pointer-events:none}
+.gallery-slide figcaption{position:absolute;z-index:2;bottom:49px;left:20px;right:60px;color:#fff;font-size:clamp(.85rem,1.5vw,1.05rem);font-weight:800;line-height:1.2;text-shadow:0 1px 5px #000}
+.gallery-arrow{position:absolute;z-index:4;top:50%;transform:translateY(-50%);width:40px;height:44px;background:rgba(17,17,17,.75);color:white;border:1px solid #ffffff50;border-radius:8px;display:grid;place-items:center;padding:0;transition:background .2s}
+.gallery-arrow:hover{background:#eb500c}.gallery-prev{left:10px}.gallery-next{right:10px}.gallery-arrow svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.gallery-controls{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;z-index:4;background:#151515b8;border-radius:24px;padding:2px 6px 2px 9px}
+.gallery-dots{display:flex;align-items:center;gap:1px}.gallery-dot{background:transparent;padding:7px 5px;display:grid;place-items:center}.gallery-dot:after{content:'';width:8px;height:8px;border-radius:10px;background:#ffffffa8;transition:width .25s,background .25s}.gallery-dot.is-active:after{background:#ff681f;width:20px}.gallery-pause{background:transparent;color:#fff;font-weight:900;font-size:15px;width:28px;height:28px;padding:0;line-height:1}.gallery-count{position:absolute;z-index:4;right:14px;bottom:18px;color:#fff;font-size:11px;font-weight:800;text-shadow:0 1px 5px #000}
+@media(max-width:850px){.hero-photo.photo-gallery{height:clamp(280px,58vw,430px);min-height:0}}@media(max-width:520px){.gallery-arrow{width:35px;height:40px}.gallery-slide figcaption{left:13px;font-size:.86rem}.gallery-count{right:9px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.gallery-slide{transition:none}}
+
+
+/* Message d’accueil modifiable */
+#welcome{background:#151515;color:#fff;border:1px solid #444;color-scheme:dark;max-width:510px}#welcome .modal{padding:32px}#welcome h2{color:#fff;font-size:clamp(1.6rem,4vw,2.1rem);line-height:1.13;margin:12px 0 15px}#welcome .eyebrow{color:#ff8a45}#welcome p{color:#e5e5e5;white-space:pre-wrap;overflow-wrap:anywhere}#welcome .close{color:#fff;background:#363636}#welcome .secondary{background:#fff;color:#191a1c}#welcome .primary{background:#eb500c;color:#fff}#welcome .actions{margin-top:24px}#photo-gallery.gallery-empty .gallery-arrow,#photo-gallery.gallery-empty .gallery-controls,#photo-gallery.gallery-empty .gallery-count{display:none}#photo-gallery .gallery-dots{max-width:min(210px,45vw);overflow:auto}#photo-gallery.gallery-single .gallery-arrow,#photo-gallery.gallery-single .gallery-controls,#photo-gallery.gallery-single .gallery-count{display:none}.admin-link{font-size:.8rem;color:var(--muted);text-decoration:underline}
+</style>
+</head>
+<body>
+
+<div id="arrival-intro" hidden role="region" aria-label="Animation de bienvenue">
+  <div class="intro-controls"><button id="arrival-sound" type="button" aria-pressed="true">Son activé</button><button id="arrival-skip" type="button">Passer ›</button></div>
+  <svg class="intro-stage" viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="ar-paint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9b38"/><stop offset=".24" stop-color="#f97613"/><stop offset=".82" stop-color="#e65a07"/><stop offset="1" stop-color="#b84708"/></linearGradient>
+      <linearGradient id="ar-cab" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#f8fafb"/><stop offset="1" stop-color="#c6cbd0"/></linearGradient>
+      <linearGradient id="ar-glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a3c4d2"/><stop offset=".42" stop-color="#5e8599"/><stop offset=".45" stop-color="#456270"/><stop offset="1" stop-color="#233b49"/></linearGradient>
+      <radialGradient id="ar-tire"><stop stop-color="#4a4b4c"/><stop offset=".62" stop-color="#252729"/><stop offset="1" stop-color="#141617"/></radialGradient>
+      <linearGradient id="ar-metal"><stop stop-color="#323638"/><stop offset=".45" stop-color="#92989a"/><stop offset=".55" stop-color="#d2d5d6"/><stop offset="1" stop-color="#515659"/></linearGradient>
+      <g id="ar-wheel"><circle r="26" fill="#161719"/><circle r="24" fill="url(#ar-tire)" stroke="#3b3e40" stroke-width="1.5"/><circle r="19" fill="none" stroke="#505153" stroke-width=".8" stroke-dasharray="3 4"/><circle r="15" fill="#8b9093" stroke="#24282b" stroke-width="2"/><g fill="#353a3d"><circle cx="0" cy="-10" r="2.3"/><circle cx="9" cy="-5" r="2.3"/><circle cx="9" cy="5" r="2.3"/><circle cx="0" cy="10" r="2.3"/><circle cx="-9" cy="5" r="2.3"/><circle cx="-9" cy="-5" r="2.3"/></g><circle r="6" fill="url(#ar-metal)" stroke="#5d6468" stroke-width="1"/></g>
+      <g id="ar-bin">
+        <path d="M0 13 17 2 207 2 222 13 218 109 5 109Z" fill="#93400a" stroke="#77350b" stroke-width="1.5"/>
+        <path d="M2 14H221L214 103H9Z" fill="url(#ar-paint)" stroke="#b74c09" stroke-width="1.5"/>
+        <path d="M3 13 17 3H207L222 13H3Z" fill="#783308"/><path d="M17 5H207L214 10H11Z" fill="#39281c"/>
+        <path d="M0 11H223V20H0Z" rx="2" fill="#f5831c" stroke="#b64b07"/><path d="M4 13H219" stroke="#ffc17b" stroke-width="2"/>
+        <path d="M8 100H217V110H8Z" fill="#ad4308"/><path d="M11 101H214" stroke="#ff9b39" stroke-width="1.6"/>
+        <g fill="#f98722" stroke="#b94a07" stroke-width="1.4"><path d="M16 21h7l-4 79h-7z"/><path d="M17 22l-4 76" stroke="#ffb968" stroke-width="1"/><path d="M54 21h7l-4 79h-7z"/><path d="M55 22l-4 76" stroke="#ffb968" stroke-width="1"/><path d="M93 21h7l-4 79h-7z"/><path d="M94 22l-4 76" stroke="#ffb968" stroke-width="1"/><path d="M132 21h7l-4 79h-7z"/><path d="M133 22l-4 76" stroke="#ffb968" stroke-width="1"/><path d="M171 21h7l-4 79h-7z"/><path d="M172 22l-4 76" stroke="#ffb968" stroke-width="1"/><path d="M210 21h7l-4 79h-7z"/><path d="M211 22l-4 76" stroke="#ffb968" stroke-width="1"/></g>
+        <path d="M13 110h22v5H13zm171 0h21v5h-21z" fill="#3e4142"/><path d="M0 41h-6v15h6" fill="none" stroke="#474747" stroke-width="3"/>
+        <g transform="translate(69 39)"><rect width="86" height="25" rx="2" fill="#fff" opacity=".96"/><text x="43" y="10" font-size="7.8" font-weight="900" font-style="italic" text-anchor="middle" fill="#e85809">LA BENNE</text><text x="43" y="19" font-size="7.8" font-weight="900" font-style="italic" text-anchor="middle" fill="#252525">ARGONNAISE</text></g>
+        <path d="M198 28h10v5h-10zM15 88h11v5H15z" fill="#f1e2d6" opacity=".8"/>
+      </g>
+    </defs>
+    <path d="M35 263H865" stroke="#d5d2ce" stroke-width="1.4" stroke-linecap="round"/>
+    <g id="ar-streaks" opacity="0" stroke="#c8c5c2" stroke-width="2" stroke-linecap="round"><path d="M650 155h108m-65 19h94m-121 17h139"/></g>
+    <g id="ar-skids" opacity="0" stroke="#9b9997" stroke-width="2.5" stroke-linecap="round"><path d="M517 263h119m-107 4h100"/></g>
+    <ellipse id="ar-shadow" cx="400" cy="263" rx="185" ry="8" fill="#292929" opacity=".11"/>
+    <g id="ar-truck" transform="translate(1000 0)">
+      <g id="ar-suspension">
+        <path d="M88 203H353L361 217H96Z" fill="#2e3031" stroke="#18191a" stroke-width="2"/>
+        <path d="M115 216h230v9H115z" fill="#575a5c"/>
+        <path d="M145 190h205v11H145z" fill="#3c4143" stroke="#212425" stroke-width="1.5"/><path d="M148 192h198" stroke="#96999a" stroke-width="2"/>
+        <path d="M169 224h66v15h-66z" fill="#8d9295" stroke="#4b5053" stroke-width="1.4"/><path d="M179 224v15m46-15v15" stroke="#464b4f" stroke-width="3"/>
+        <path d="M350 216h12v10h-12z" fill="#3c3e40"/><rect x="351" y="216" width="9" height="5" rx="1" fill="#d7351e"/>
+        <path d="M22 219L9 214 8 201 14 184 30 180 52 131Q56 123 67 121H113Q127 123 131 139L139 209 128 220H103Q101 192 76 191 49 192 47 220Z" fill="url(#ar-cab)" stroke="#4b5357" stroke-width="1.6"/>
+        <path d="M32 179 56 135Q59 130 67 130H73L70 166Z" fill="url(#ar-glass)" stroke="#394951" stroke-width="1.5"/><path d="M78 130H112Q120 131 122 143L125 164 77 165Z" fill="url(#ar-glass)" stroke="#394951" stroke-width="1.5"/>
+        <path d="M81 134h27l-28 25z" fill="#dcebf0" opacity=".2"/>
+        <path d="M75 168H125L130 207H102Q96 188 77 188Z" fill="none" stroke="#a0a5a8" stroke-width="1.2"/>
+        <rect x="109" y="169" width="12" height="3" rx="1.5" fill="#42464a"/>
+        <path d="M64 160h-9v18" stroke="#333b40" stroke-width="2" fill="none"/><rect x="49" y="153" width="9" height="16" rx="2" fill="#272c30"/>
+        <path d="M13 186 31 183 30 195 12 197Z" fill="#e2eef2" stroke="#8a969d"/><path d="M9 199h25l-1 6H8z" fill="#3c4448"/>
+        <path d="M8 208 32 208 43 219H21L9 215Z" fill="#343a3e"/>
+        <path d="M33 182 72 169 72 176 30 190Z" fill="#ed6414"/><path d="M31 191 69 178 69 181 29 195Z" fill="#373b3d"/>
+        <text x="101" y="180" font-size="7.3" font-weight="900" text-anchor="middle" fill="#e85809" font-style="italic">LA BENNE</text><text x="101" y="187" font-size="6.4" font-weight="900" text-anchor="middle" fill="#212529" font-style="italic">ARGONNAISE</text>
+        <rect x="140" y="145" width="24" height="48" rx="2" fill="#e6e8e9" stroke="#92979b" stroke-width="1.2"/><path d="M145 151h14v8h-14z" fill="#55595b"/><path d="M145 166h14m-14 3h14m-14 3h14" stroke="#a6aaac"/>
+        <path d="M276 226q0-34 28-34t29 34" fill="none" stroke="#383c3e" stroke-width="6"/>
+        <g transform="translate(76 237)"><use id="ar-wheel-front" href="#ar-wheel"/></g><g transform="translate(304 237)"><use id="ar-wheel-back" href="#ar-wheel"/></g>
+      </g>
+    </g>
+    <g id="ar-lift" opacity="0"><path id="ar-hydraulic" stroke="#a0a5a8" stroke-width="7" stroke-linecap="round" fill="none"/><path id="ar-arm" stroke="#373a3c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path id="ar-arm-edge" stroke="#929596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <g id="ar-bin-moving" transform="translate(1140 82)"><use href="#ar-bin"/></g>
+    <g id="ar-smoke" opacity="0" fill="#c6c4c0"><circle cx="0" cy="0" r="12"/><circle cx="16" cy="-7" r="16"/><circle cx="33" cy="-3" r="11"/><circle cx="44" cy="-10" r="8"/></g>
+  </svg>
+  <div class="intro-caption">LA BENNE ARGONNAISE</div>
+</div>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
+<symbol id="truck" viewBox="0 0 24 24"><path d="M1 4h14v13H1zM15 8h4l4 4v5h-8M19 8v5h4"/><circle cx="5.5" cy="18" r="2.5" fill="white"/><circle cx="18.5" cy="18" r="2.5" fill="white"/></symbol>
+<symbol id="skip" viewBox="0 0 24 24"><path d="m2 8 5-4h14l2 4-4 12H5L2 8zM2 8h21M8 8l1 12m6-12-1 12"/></symbol>
+<symbol id="recycle" viewBox="0 0 24 24"><path d="m8 6 3-4 4 6m-4 0h4V4M18 10l4 6-2 3h-7m3-3-3 3 3 3M8 19H4l-2-3 4-7m-4 1 4-1 1 4"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 2l-1.3 1.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2-.6l3 .5a2 2 0 0 1 2 2.3z"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 5 8 9 10 4-2 9-5 9-10V6zM8 12l3 3 5-6"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="snowflake" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M3.6 10l4.1-1.1L6.6 4.8M17.4 19.2l-1.1-4.1 4.1-1.1M6.6 19.2l1.1-4.1L3.6 14M20.4 10l-4.1-1.1 1.1-4.1"/></symbol>
+</defs></svg>
+<header><div class="wrap header"><a href="#accueil" class="brand-link" aria-label="La Benne Argonnaise, accueil"><div class="brand"><div class="brand-logo" aria-hidden="true"><span class="brand-swoosh"></span><span class="brand-sarl">SARL</span><div class="brand-main"><span class="brand-line1">LA BENNE</span><span class="brand-line2">ARGONNAISE</span></div><span class="brand-tag">Transport de marchandises</span></div></div></a><nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#services">Nos services</a><a href="#presentation">L'entreprise</a><button class="btn primary" data-contact><svg class="ico"><use href="#phone"/></svg> Contact</button></nav></div></header>
+<main id="accueil">
+<section class="hero"><div class="wrap"><div class="hero-layout"><div class="hero-copy"><div class="eyebrow">Votre partenaire en Argonne</div><h1>Transport &<br>location de <span>bennes.</span></h1><p>La Benne Argonnaise accompagne les particuliers et les professionnels dans leurs besoins de transport, d'évacuation de déchets et de location de bennes. Une entreprise de proximité, à votre écoute.</p><div class="actions"><button class="btn primary" data-contact>Demander un devis <svg class="ico"><use href="#arrow"/></svg></button><a class="btn secondary" href="#services">Découvrir nos services</a></div></div><div class="hero-photo photo-gallery" id="photo-gallery" role="region" aria-roledescription="diaporama" aria-label="Photos de La Benne Argonnaise" tabindex="0"><div class="gallery-track"><figure class="gallery-slide is-active" aria-hidden="false"><div class="gallery-blur" aria-hidden="true"></div><img src="photos/photo-01.webp" alt="Camion de La Benne Argonnaise transportant des caisses en bois" decoding="async" draggable="false"><figcaption>Transport de marchandises</figcaption></figure><figure class="gallery-slide" aria-hidden="true"><div class="gallery-blur" aria-hidden="true"></div><img src="photos/photo-02.webp" alt="Benne orange de grande capacité près d’une mini-pelle" decoding="async" draggable="false"><figcaption>Location de bennes</figcaption></figure><figure class="gallery-slide" aria-hidden="true"><div class="gallery-blur" aria-hidden="true"></div><img src="photos/photo-03.webp" alt="Benne chargée de gravats sur un chantier" decoding="async" draggable="false"><figcaption>Évacuation de gravats</figcaption></figure><figure class="gallery-slide" aria-hidden="true"><div class="gallery-blur" aria-hidden="true"></div><img src="photos/photo-04.webp" alt="Camion équipé d’une caisse frigorifique" decoding="async" draggable="false"><figcaption>Location frigorifique</figcaption></figure><figure class="gallery-slide" aria-hidden="true"><div class="gallery-blur" aria-hidden="true"></div><img src="photos/photo-05.webp" alt="Camion de l’entreprise et benne orange sur un terrain" decoding="async" draggable="false"><figcaption>Livraison de bennes</figcaption></figure><figure class="gallery-slide" aria-hidden="true"><div class="gallery-blur" aria-hidden="true"></div><img src="photos/photo-06.webp" alt="Camion transportant une voiture blanche sur un plateau" decoding="async" draggable="false"><figcaption>Transport de véhicules</figcaption></figure></div><button type="button" class="gallery-arrow gallery-prev" aria-label="Photo précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" class="gallery-arrow gallery-next" aria-label="Photo suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><div class="gallery-controls"><div class="gallery-dots"><button type="button" class="gallery-dot is-active" aria-label="Afficher la photo 1" aria-current="true"></button><button type="button" class="gallery-dot" aria-label="Afficher la photo 2" aria-current="false"></button><button type="button" class="gallery-dot" aria-label="Afficher la photo 3" aria-current="false"></button><button type="button" class="gallery-dot" aria-label="Afficher la photo 4" aria-current="false"></button><button type="button" class="gallery-dot" aria-label="Afficher la photo 5" aria-current="false"></button><button type="button" class="gallery-dot" aria-label="Afficher la photo 6" aria-current="false"></button></div><button type="button" class="gallery-pause" aria-label="Mettre le défilement en pause" title="Pause">Ⅱ</button></div><span class="gallery-count" aria-hidden="true">01 / 06</span></div></div><div class="benefits"><div class="benefit"><svg class="ico"><use href="#check"/></svg> Transport en sécurité</div><div class="benefit"><svg class="ico"><use href="#clock"/></svg> Réactivité et ponctualité</div><div class="benefit"><svg class="ico"><use href="#pin"/></svg> Service local de proximité</div></div></div></section>
+<section id="services" class="content"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Nos prestations</div><h2>Des services adaptés<br>à vos besoins.</h2></div><p>Sélectionnez une prestation pour en découvrir le détail.</p></div><div class="services"><button type="button" class="service service-link" data-service="transport" aria-controls="detail-transport" aria-expanded="false"><svg class="ico" aria-hidden="true"><use href="#truck"/></svg><h3>Transport de marchandises</h3><span class="service-more">En savoir plus <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></button><button type="button" class="service service-link" data-service="bennes" aria-controls="detail-bennes" aria-expanded="false"><svg class="ico" aria-hidden="true"><use href="#skip"/></svg><h3>Location de bennes</h3><span class="service-more">En savoir plus <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></button><button type="button" class="service service-link" data-service="collecte" aria-controls="detail-collecte" aria-expanded="false"><svg class="ico" aria-hidden="true"><use href="#recycle"/></svg><h3>Collecte et valorisation</h3><span class="service-more">En savoir plus <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></button><button type="button" class="service service-link" data-service="frigorifique" aria-controls="detail-frigorifique" aria-expanded="false"><svg class="ico" aria-hidden="true"><use href="#snowflake"/></svg><h3>Location de caisses frigorifiques</h3><span class="service-more">En savoir plus <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></button></div><article class="service-detail" id="detail-transport" hidden tabindex="-1"><div class="eyebrow">Nos prestations</div><h3>Transport de marchandises</h3><p>Transport routier de marchandises avec des véhicules de moins de 3,5 tonnes. Organisation de vos enlèvements et livraisons selon vos besoins.</p><div class="actions"><button class="btn primary" data-contact>Demander un devis <svg class="ico"><use href="#arrow"/></svg></button><button type="button" class="btn secondary" data-service-back>Retour aux prestations</button></div></article><article class="service-detail" id="detail-bennes" hidden tabindex="-1"><div class="eyebrow">Nos prestations</div><h3>Location de bennes</h3><p>Mise à disposition de bennes au sol pour vos travaux, débarras ou autres besoins d&#x27;évacuation. Modalités et déchets acceptés à confirmer ensemble.</p><div class="actions"><button class="btn primary" data-contact>Demander un devis <svg class="ico"><use href="#arrow"/></svg></button><button type="button" class="btn secondary" data-service-back>Retour aux prestations</button></div></article><article class="service-detail" id="detail-collecte" hidden tabindex="-1"><div class="eyebrow">Nos prestations</div><h3>Collecte et valorisation</h3><p>Collecte, transport et orientation des déchets vers des solutions de valorisation adaptées à leur nature.</p><div class="actions"><button class="btn primary" data-contact>Demander un devis <svg class="ico"><use href="#arrow"/></svg></button><button type="button" class="btn secondary" data-service-back>Retour aux prestations</button></div></article><article class="service-detail" id="detail-frigorifique" hidden tabindex="-1"><div class="eyebrow">Nos prestations</div><h3>Location de caisses frigorifiques</h3><p>Location de caisses frigorifiques pour vos besoins de conservation au froid. Contactez-nous pour connaître les disponibilités, les dimensions, les températures possibles et les modalités de location.</p><div class="actions"><button class="btn primary" data-contact>Demander un devis <svg class="ico"><use href="#arrow"/></svg></button><button type="button" class="btn secondary" data-service-back>Retour aux prestations</button></div></article></div></section>
+<section id="presentation" class="content about"><div class="wrap about-grid"><div><div class="eyebrow">Qui sommes-nous ?</div><h2>Une entreprise locale,<br>au service de vos projets.</h2><p>Implantée en Argonne, La Benne Argonnaise est une SARL créée en 2026. Notre activité s'articule autour du transport de marchandises, de la location de bennes et des services associés.</p><p>Que vous soyez un particulier ou un professionnel, contactez-nous pour échanger sur votre projet et définir ensemble la solution qui vous convient.</p><div class="actions"><button class="btn primary" data-contact>Parlons de votre projet</button></div></div><div class="about-card"><div><svg class="ico"><use href="#pin"/></svg><span><strong>Une entreprise en Argonne</strong><small>Siège social : Sainte-Menehould (Marne)</small></span></div><div><svg class="ico"><use href="#truck"/></svg><span><strong>Transport et location</strong><small>Prestations pour vos besoins de transport et d'évacuation</small></span></div><div><svg class="ico"><use href="#phone"/></svg><span><strong>Un contact direct</strong><small>06 78 95 13 99<br><a href="mailto:Contact@labenneargonnaise.fr" style="overflow-wrap:anywhere">Contact@labenneargonnaise.fr</a></small></span></div></div></div></section>
+<div class="wrap callout"><div><h2>Un besoin ? Un projet ?</h2><p>Contactez La Benne Argonnaise pour en discuter.</p></div><button class="btn" data-contact><svg class="ico"><use href="#phone"/></svg> 06 78 95 13 99</button></div>
+</main>
+<footer class="footer"><div class="wrap"><span>© 2026 SARL La Benne Argonnaise</span><span>SIRET : 107 365 819 00013</span><a href="mailto:Contact@labenneargonnaise.fr">Contact@labenneargonnaise.fr</a><button class="text-button" data-contact>Contact & informations société</button><a class="admin-link" href="admin.html">Admin</a></div></footer>
+<dialog id="contact" aria-labelledby="contact-title"><div class="modal"><div class="modal-top"><div><div class="eyebrow">À votre écoute</div><h2 id="contact-title">Contactez-nous</h2></div><button class="close" aria-label="Fermer la fenêtre" id="close">×</button></div><p>Une question, une location de benne ou un transport à organiser ? Appelez-nous pour préciser votre demande.</p><div class="contact-line"><small>Téléphone</small><a href="tel:+33678951399">06 78 95 13 99</a></div><div class="contact-line"><small>Adresse e-mail</small><a style="font-size:clamp(.85rem,3.8vw,1.08rem);overflow-wrap:anywhere" href="mailto:Contact@labenneargonnaise.fr">Contact@labenneargonnaise.fr</a></div><div class="contact-line"><small>Entreprise</small><strong>SARL La Benne Argonnaise</strong></div><div class="contact-line"><small>Siège social</small><strong>4 rue de Norval<br>51800 Sainte-Menehould</strong></div><div class="actions"><a class="btn primary" href="tel:+33678951399"><svg class="ico"><use href="#phone"/></svg> Appeler</a><a class="btn secondary" href="mailto:Contact@labenneargonnaise.fr">Envoyer un e-mail</a><button class="btn secondary" id="copy">Copier le numéro</button></div><div class="feedback" id="feedback" role="status"></div><details class="legal"><summary>Informations juridiques de la société</summary><p>SIREN : 107 365 819<br>SIRET : 107 365 819 00013<br>RCS Châlons-en-Champagne<br>Capital social : 5 000 €<br>TVA intracommunautaire : FR45107365819</p><p><a href="https://www.pagesjaunes.fr/siret/10736581900013" target="_blank" rel="noopener noreferrer">Source des informations publiques</a></p></details></div></dialog>
+<dialog id="welcome" aria-labelledby="welcome-title"><div class="modal"><div class="modal-top"><div><div class="eyebrow">La Benne Argonnaise</div><h2 id="welcome-title"></h2></div><button class="close" id="welcome-close" aria-label="Fermer">×</button></div><p id="welcome-message"></p><div class="actions"><button class="btn primary" id="welcome-contact">Nous contacter</button><button class="btn secondary" id="welcome-continue">Découvrir le site</button></div></div></dialog>
+<script>
+const dialog=document.getElementById('contact'),feedback=document.getElementById('feedback');
+document.querySelectorAll('[data-contact]').forEach(button=>button.addEventListener('click',()=>{feedback.textContent='';if(!dialog.open)dialog.showModal()}));
+document.getElementById('close').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()}});
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('06 78 95 13 99');feedback.textContent='Numéro copié.'}catch{const t=document.createElement('textarea');t.value='06 78 95 13 99';dialog.append(t);t.select();try{feedback.textContent=document.execCommand('copy')?'Numéro copié.':'Sélectionnez le numéro pour le copier.'}catch{feedback.textContent='Sélectionnez le numéro pour le copier.'}t.remove()}});
+
+const serviceButtons=[...document.querySelectorAll('[data-service]')];
+let activeServiceButton=null;
+serviceButtons.forEach(button=>button.addEventListener('click',()=>{
+  serviceButtons.forEach(other=>{other.setAttribute('aria-expanded','false');document.getElementById(other.getAttribute('aria-controls')).hidden=true});
+  const detail=document.getElementById(button.getAttribute('aria-controls'));
+  detail.hidden=false;button.setAttribute('aria-expanded','true');activeServiceButton=button;
+  detail.focus({preventScroll:true});detail.scrollIntoView({block:'start'});
+}));
+document.querySelectorAll('[data-service-back]').forEach(button=>button.addEventListener('click',()=>{
+  button.closest('.service-detail').hidden=true;
+  if(activeServiceButton){activeServiceButton.setAttribute('aria-expanded','false');activeServiceButton.focus({preventScroll:true});activeServiceButton.scrollIntoView({block:'center'});activeServiceButton=null;}
+}));
+</script>
+
+<script>
+(()=>{
+  const intro=document.getElementById('arrival-intro');
+  if(!intro||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const get=id=>document.getElementById(id), truck=get('ar-truck'), suspension=get('ar-suspension'), bin=get('ar-bin-moving'), lift=get('ar-lift'), arm=get('ar-arm'), edge=get('ar-arm-edge'), hydraulic=get('ar-hydraulic'), shadow=get('ar-shadow'), smoke=get('ar-smoke'), skids=get('ar-skids'), streaks=get('ar-streaks'), sound=get('arrival-sound');
+  const clamp=(v)=>Math.max(0,Math.min(1,v)),mix=(a,b,t)=>a+(b-a)*t,ease=t=>{t=clamp(t);return t*t*(3-2*t)},out=t=>1-Math.pow(1-clamp(t),3);
+  let context=null, enabled=false, wanted=true, start=0, frame=0, finished=true, hideTimer=0, brakePlayed=false, departureHornPlayed=false, dropPlayed=false, enginePlayed=false, previousX=970, rotation=0, elapsed=0;
+  const nodes=[];
+  function stopSounds(){for(const n of nodes.splice(0)){try{n.stop()}catch(_){}}}
+  function updateSound(){
+    sound.setAttribute('aria-pressed',String(wanted));
+    sound.textContent=!wanted?'Son coupé':enabled?'Son activé':'🔊 Activer le son et rejouer';
+  }
+  function audioOn(restart=false){
+    if(!wanted)return;
+    try{
+      const Audio=window.AudioContext||window.webkitAudioContext;
+      if(!Audio){updateSound();return;}
+      if(!context||context.state==='closed')context=new Audio();
+      const sync=()=>{
+        if(finished||!wanted)return;
+        const wasEnabled=enabled;
+        enabled=context.state==='running';updateSound();
+        if(enabled&&!wasEnabled&&restart&&elapsed>.05)resetTimeline();
+      };
+      if(context.state==='running'){sync();return;}
+      context.resume().then(sync).catch(()=>updateSound());
+      sync();
+    }catch(_){updateSound();}
+  }
+  function effect(kind){
+    if(!enabled||!context||context.state!=='running')return;
+    try{
+      const now=context.currentTime;
+      if(kind==='horn'){
+        // Deux coups courts de klaxon à double tonalité, comme un utilitaire.
+        for(const offset of [0,.24]){
+          const time=now+offset, bus=context.createGain(), tone=context.createBiquadFilter();
+          tone.type='lowpass';tone.frequency.value=1850;bus.gain.setValueAtTime(.0001,time);bus.gain.exponentialRampToValueAtTime(.17,time+.018);bus.gain.setValueAtTime(.17,time+.105);bus.gain.exponentialRampToValueAtTime(.0001,time+.18);tone.connect(bus).connect(context.destination);
+          for(const [freq,level] of [[405,.60],[495,.40]]){
+            const o=context.createOscillator(),g=context.createGain();o.type='sawtooth';o.frequency.setValueAtTime(freq*.96,time);o.frequency.exponentialRampToValueAtTime(freq,time+.03);g.gain.value=level;o.connect(g).connect(tone);o.start(time);o.stop(time+.19);nodes.push(o);
+          }
+        }return;
+      }
+      const duration=kind==='brake'?.58:kind==='drop'?.22:.48;
+      const buffer=context.createBuffer(1,Math.ceil(context.sampleRate*duration),context.sampleRate), data=buffer.getChannelData(0);
+      for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;
+      const source=context.createBufferSource(),filter=context.createBiquadFilter(),gain=context.createGain();
+      source.buffer=buffer;filter.type=kind==='brake'?'bandpass':'lowpass';filter.frequency.setValueAtTime(kind==='brake'?1850:kind==='drop'?240:125,now);filter.frequency.exponentialRampToValueAtTime(kind==='brake'?650:kind==='drop'?60:350,now+duration);filter.Q.value=kind==='brake'?4:0.7;
+      const level=kind==='brake'?.27:kind==='drop'?.23:.08;gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(level,now+.025);gain.gain.exponentialRampToValueAtTime(.0001,now+duration);source.connect(filter).connect(gain).connect(context.destination);source.start();source.stop(now+duration);nodes.push(source);
+      if(kind==='brake'){
+        const osc=context.createOscillator(), og=context.createGain();osc.type='triangle';osc.frequency.setValueAtTime(1550,now);osc.frequency.exponentialRampToValueAtTime(720,now+.40);og.gain.setValueAtTime(.0001,now);og.gain.exponentialRampToValueAtTime(.065,now+.035);og.gain.exponentialRampToValueAtTime(.0001,now+.46);osc.connect(og).connect(context.destination);osc.start();osc.stop(now+.47);nodes.push(osc);
+      }
+    }catch(_){}
+  }
+  function finish(){
+    if(finished)return;
+    finished=true;cancelAnimationFrame(frame);intro.classList.add('leaving');stopSounds();
+    hideTimer=setTimeout(()=>{if(finished)intro.hidden=true},290);
+  }
+  function resetTimeline(){
+    cancelAnimationFrame(frame);stopSounds();start=0;elapsed=0;previousX=970;rotation=0;
+    brakePlayed=departureHornPlayed=dropPlayed=enginePlayed=false;
+    draw(performance.now());
+  }
+  function playIntro(){
+    clearTimeout(hideTimer);cancelAnimationFrame(frame);stopSounds();
+    finished=false;intro.hidden=false;intro.classList.remove('leaving');
+    enabled=Boolean(wanted&&context&&context.state==='running');updateSound();
+    resetTimeline();audioOn();
+  }
+  sound.addEventListener('click',()=>{
+    if(wanted&&enabled){wanted=false;enabled=false;stopSounds();updateSound();}
+    else{wanted=true;audioOn(true);}
+  });
+  get('arrival-skip').addEventListener('click',finish);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!finished)finish()});
+  intro.addEventListener('pointerdown',e=>{
+    if(!finished&&wanted&&!enabled&&!e.target.closest('button'))audioOn(true);
+  });
+  document.querySelectorAll('.brand-link').forEach(logo=>logo.addEventListener('click',e=>{
+    e.preventDefault();window.scrollTo({top:0,behavior:'instant'});wanted=true;playIntro();
+  }));
+  function draw(now){
+    if(finished)return;if(!start)start=now;const t=elapsed=(now-start)/1000;
+    let x=190;
+    if(t<.93)x=mix(970,190,1-Math.pow(1-clamp(t/.93),1.85));
+    else if(t>2.95)x=mix(190,-440,Math.pow(clamp((t-2.95)/.83),1.65));
+    rotation+=(x-previousX)*180/(Math.PI*26);previousX=x;
+    truck.setAttribute('transform',`translate(${x} 0)`);get('ar-wheel-front').setAttribute('transform',`rotate(${rotation})`);get('ar-wheel-back').setAttribute('transform',`rotate(${rotation})`);
+    const bounce=t>.73&&t<1.13?Math.sin((t-.73)*Math.PI/.40)*2.1:0;
+    suspension.setAttribute('transform',`rotate(${bounce} 304 237)`);
+    const shadowX=x+185;shadow.setAttribute('cx',shadowX);
+    let bx=x+136,by=77,angle=0;
+    if(t>=1.12&&t<1.65){let q=ease((t-1.12)/.53);bx=326+q*28;by=77-q*8;angle=27*q;}
+    else if(t>=1.65&&t<2.64){let q=ease((t-1.65)/.99);bx=mix(354,555,q);by=mix(69,147,q);angle=27*(1-q);}
+    else if(t>=2.64){bx=555;by=147;angle=0;}
+    bin.setAttribute('transform',`translate(${bx} ${by}) rotate(${angle} 222 110)`);
+    if(t>=1.08&&t<2.95){
+      const rad=angle*Math.PI/180, dx=-222,dy=-65;
+      let hx=bx+222+dx*Math.cos(rad)-dy*Math.sin(rad),hy=by+110+dx*Math.sin(rad)+dy*Math.cos(rad);
+      const pivotX=x+334,pivotY=198;
+      if(t>=2.64){const r=ease((t-2.64)/.31);hx=mix(hx,x+153,r);hy=mix(hy,190,r)}
+      const elbowX=mix(pivotX,hx,.45),elbowY=Math.min(pivotY,hy)-15;
+      const path=`M${pivotX} ${pivotY} L${elbowX} ${elbowY} L${hx} ${hy}`;arm.setAttribute('d',path);edge.setAttribute('d',path);hydraulic.setAttribute('d',`M${x+235} 211 L${elbowX} ${elbowY}`);lift.setAttribute('opacity',1);
+    }else lift.setAttribute('opacity',0);
+    streaks.setAttribute('opacity',t<.78?Math.sin(Math.PI*clamp(t/.85))*.8:0);
+    skids.setAttribute('opacity',t>.70&&t<2.3?Math.min(.5,(t-.70)*3)*(1-clamp((t-1.2)/1.1)):0);
+    let puff=clamp((t-.77)/.60);smoke.setAttribute('opacity',t>.77&&t<1.37?Math.sin(puff*Math.PI)*.38:0);smoke.setAttribute('transform',`translate(${x+324+puff*37} ${249-puff*16}) scale(${.6+puff*.8})`);
+    if(t>=.74&&!brakePlayed&&enabled){brakePlayed=true;effect('brake')}
+    if(t>=2.63&&!dropPlayed){dropPlayed=true;effect('drop')}
+    if(t>=2.97&&!enginePlayed){enginePlayed=true;effect('engine')}
+    if(t>=3.06&&!departureHornPlayed&&enabled){departureHornPlayed=true;effect('horn')}
+    if(t>=4.03)finish();else frame=requestAnimationFrame(draw);
+  }
+  playIntro();
+})();
+</script>
+
+<script>
+(async()=>{
+ const gallery=document.getElementById('photo-gallery'); if(!gallery)return;
+ let content=null;
+ try{const res=await fetch('site-content.json',{cache:'no-store'});if(res.ok)content=await res.json();}catch(e){console.warn('Contenu personnalisé indisponible',e)}
+ const selectors={intro:'.hero-copy p',presentation1:'#presentation .about-grid > div:first-child > p:nth-of-type(1)',presentation2:'#presentation .about-grid > div:first-child > p:nth-of-type(2)',transport:'#detail-transport p',bennes:'#detail-bennes p',collecte:'#detail-collecte p',frigorifique:'#detail-frigorifique p'};
+ for(const [key,selector] of Object.entries(selectors)){const el=document.querySelector(selector);if(el&&typeof content?.texts?.[key]==='string')el.textContent=content.texts[key]}
+ const welcome=content?.welcome; const welcomeDialog=document.getElementById('welcome');
+ if(welcome?.enabled&&welcomeDialog){
+  document.getElementById('welcome-title').textContent=String(welcome.title||'Bienvenue à La Benne Argonnaise !');
+  document.getElementById('welcome-message').textContent=String(welcome.message||'');
+  document.getElementById('welcome-contact').hidden=welcome.contactButton===false;
+  document.getElementById('welcome-close').onclick=()=>welcomeDialog.close();
+  document.getElementById('welcome-continue').onclick=()=>welcomeDialog.close();
+  document.getElementById('welcome-contact').onclick=()=>{welcomeDialog.close();if(!dialog.open)dialog.showModal()};
+  const intro=document.getElementById('arrival-intro');let shown=false;
+  const maybeShow=()=>{if(shown||intro&&!intro.hidden||dialog.open)return;shown=true;observer?.disconnect();welcomeDialog.showModal()};
+  const observer=intro?new MutationObserver(maybeShow):null;if(observer)observer.observe(intro,{attributes:true,attributeFilter:['hidden']});
+  dialog.addEventListener('close',maybeShow,{once:true});maybeShow();
+ }
+ if(Array.isArray(content?.photos)){
+  const track=gallery.querySelector('.gallery-track'),dots=gallery.querySelector('.gallery-dots');track.replaceChildren();dots.replaceChildren();
+  const valid=content.photos.filter(p=>p&&typeof p.src==='string'&&/^photos\/[a-zA-Z0-9._-]+\.(webp|jpg|jpeg|png)$/i.test(p.src));
+  valid.forEach((p,i)=>{const f=document.createElement('figure');f.className='gallery-slide'+(i===0?' is-active':'');f.setAttribute('aria-hidden',String(i!==0));const blur=document.createElement('div');blur.className='gallery-blur';blur.setAttribute('aria-hidden','true');const img=document.createElement('img');img.src=p.src;img.alt=String(p.alt||p.caption||'Photo de l’entreprise');img.decoding='async';img.draggable=false;const cap=document.createElement('figcaption');cap.textContent=String(p.caption||'');f.append(blur,img,cap);track.append(f);const dot=document.createElement('button');dot.type='button';dot.className='gallery-dot'+(i===0?' is-active':'');dot.setAttribute('aria-label','Afficher la photo '+(i+1));dot.setAttribute('aria-current',String(i===0));dots.append(dot)});
+  if(!valid.length){gallery.classList.add('gallery-empty');const note=document.createElement('div');note.className='photo-note';note.textContent='LA BENNE ARGONNAISE';gallery.append(note);return;}if(valid.length===1)gallery.classList.add('gallery-single');
+ }
+
+ const slides=[...gallery.querySelectorAll('.gallery-slide')],dots=[...gallery.querySelectorAll('.gallery-dot')],pause=gallery.querySelector('.gallery-pause'),count=gallery.querySelector('.gallery-count');
+ slides.forEach(slide=>slide.querySelector('.gallery-blur').style.backgroundImage=`url("${slide.querySelector('img').src}")`);
+ let index=0,timer=null,paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,hovered=false,focused=false;
+ const intro=document.getElementById('arrival-intro');
+ function schedule(){clearTimeout(timer);if(slides.length>1&&!paused&&!hovered&&!focused&&!document.hidden)timer=setTimeout(()=>{if(!intro||intro.hidden)show(index+1);else schedule()},4500)}
+ function show(n){index=(n+slides.length)%slides.length;slides.forEach((s,i)=>{s.classList.toggle('is-active',i===index);s.setAttribute('aria-hidden',String(i!==index))});dots.forEach((d,i)=>{d.classList.toggle('is-active',i===index);d.setAttribute('aria-current',String(i===index))});count.textContent=`${String(index+1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;schedule()}
+ function updatePause(){pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'Reprendre le défilement':'Mettre le défilement en pause');pause.title=paused?'Lecture':'Pause';schedule()}
+ gallery.querySelector('.gallery-prev').addEventListener('click',()=>show(index-1));gallery.querySelector('.gallery-next').addEventListener('click',()=>show(index+1));dots.forEach((d,i)=>d.addEventListener('click',()=>show(i)));pause.addEventListener('click',()=>{paused=!paused;updatePause()});
+ gallery.addEventListener('mouseenter',()=>{hovered=true;schedule()});gallery.addEventListener('mouseleave',()=>{hovered=false;schedule()});gallery.addEventListener('focusin',()=>{focused=true;schedule()});gallery.addEventListener('focusout',e=>{if(!gallery.contains(e.relatedTarget)){focused=false;schedule()}});
+ gallery.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1))}});
+ let touch=null;gallery.addEventListener('touchstart',e=>{touch=[e.changedTouches[0].clientX,e.changedTouches[0].clientY]}, {passive:true});gallery.addEventListener('touchend',e=>{if(!touch)return;const t=e.changedTouches[0],dx=t.clientX-touch[0],dy=t.clientY-touch[1];touch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3)show(index+(dx<0?1:-1))},{passive:true});gallery.addEventListener('touchcancel',()=>{touch=null},{passive:true});document.addEventListener('visibilitychange',schedule);updatePause();
+})();
+</script>
+</body>
+</html>
