@@ -9,8 +9,8 @@
     "frigorifique": "Location de caisses frigorifiques pour vos besoins de conservation au froid. Contactez-nous pour connaître les disponibilités, les dimensions, les températures possibles et les modalités de location."
   },
   "welcome": {
-    "enabled": false,
-    "title": "Bienvenue à La Benne Argonnaisa !",
+    "enabled": true,
+    "title": "Bienvenue à La Benne Argonnaisse !",
     "message": "Découvrez nos prestations de transport, de location de bennes et de caisses frigorifiques. Contactez-nous pour votre prochain projet !",
     "contactButton": true
   },
@@ -44,6 +44,34 @@
       "src": "photos/photo-06.webp",
       "caption": "Transport de véhicules",
       "alt": "Camion transportant une voiture blanche sur un plateau"
+    }
+  ],
+  "contact": {
+    "phone": "06 78 95 13 99",
+    "email": "Contact@labenneargonnaise.fr",
+    "address": "4 rue de Norval\n51800 Sainte-Menehould",
+    "town": "Sainte-Menehould (Marne)"
+  },
+  "services": [
+    {
+      "title": "Transport de marchandises",
+      "icon": "truck",
+      "description": "Transport routier de marchandises avec des véhicules de moins de 3,5 tonnes. Organisation de vos enlèvements et livraisons selon vos besoins."
+    },
+    {
+      "title": "Location de bennes",
+      "icon": "skip",
+      "description": "Mise à disposition de bennes au sol pour vos travaux, débarras ou autres besoins d'évacuation. Modalités et déchets acceptés à confirmer ensemble."
+    },
+    {
+      "title": "Collecte et valorisation",
+      "icon": "recycle",
+      "description": "Collecte, transport et orientation des déchets vers des solutions de valorisation adaptées à leur nature."
+    },
+    {
+      "title": "Location de caisses frigorifiques",
+      "icon": "snowflake",
+      "description": "Location de caisses frigorifiques pour vos besoins de conservation au froid. Contactez-nous pour connaître les disponibilités, les dimensions, les températures possibles et les modalités de location."
     }
   ]
 }
