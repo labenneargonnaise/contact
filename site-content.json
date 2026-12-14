@@ -9,8 +9,8 @@
     "frigorifique": "Location de caisses frigorifiques pour vos besoins de conservation au froid. Contactez-nous pour connaître les disponibilités, les dimensions, les températures possibles et les modalités de location."
   },
   "welcome": {
-    "enabled": true,
-    "title": "Bienvenue à La Benne Argonnaise !",
+    "enabled": false,
+    "title": "Bienvenue à La Benne Argonnaisa !",
     "message": "Découvrez nos prestations de transport, de location de bennes et de caisses frigorifiques. Contactez-nous pour votre prochain projet !",
     "contactButton": true
   },
