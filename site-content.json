@@ -11,7 +11,7 @@
   "welcome": {
     "enabled": true,
     "title": "Bienvenue à La Benne Argonnaise !",
-    "message": "Découvrez nos prestations de transport, de location de bennes et de caisses frigorifiques. Contactez-nous pour votre prochain projet !",
+    "message": "Nous aimons les choses simples : le contact humain, le travail bien fait et les clients satisfaits !\nNous savons que chaque projet est différent. C'est pourquoi nous prenons le temps de vous écouter et de vous orienter vers la solution la plus adaptée.\nNotre priorité : vous offrir un service sérieux, chaleureux et sans complication.\n\nDécouvrez nos prestations de transport, de location de bennes et de caisses frigorifiques. Contactez-nous pour votre prochain projet !",
     "contactButton": true
   },
   "photos": [
