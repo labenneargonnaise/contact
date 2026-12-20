@@ -32,8 +32,8 @@
     },
     {
       "src": "photos/photo-04.webp",
-      "caption": "Location frigorifique",
-      "alt": "Camion équipé d’une caisse frigorifique"
+      "caption": "Location de caisse frigorifique",
+      "alt": "Location de caisse frigorifique"
     },
     {
       "src": "photos/photo-05.webp",
@@ -44,6 +44,126 @@
       "src": "photos/photo-06.webp",
       "caption": "Transport de véhicules",
       "alt": "Camion transportant une voiture blanche sur un plateau"
+    },
+    {
+      "src": "photos/8b206a4c-486c-4fe9-b731-1881b81a4f04.webp",
+      "caption": "Évacuation de gravats",
+      "alt": "Évacuation de gravats"
+    },
+    {
+      "src": "photos/25ab6ca6-bbed-41a2-8f84-1303acaab5b5.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/c9719433-e28c-446d-8529-8c72b882e216.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/ae8314e6-1ea2-402d-861a-f6b70c0d5b8b.webp",
+      "caption": "Location de caisse frigorifique",
+      "alt": "Location de caisse frigorifique"
+    },
+    {
+      "src": "photos/5e3b131a-91ae-4812-9b0e-e2325afde282.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/0bb3e805-a8fb-4ee1-a57f-98faa9dedf7b.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/bca78658-1820-4ced-9501-b50d0f6e028c.webp",
+      "caption": "Location de caisse frigorifique",
+      "alt": "Location de caisse frigorifique"
+    },
+    {
+      "src": "photos/8d4f668b-9870-4434-ab0c-f8b24b3c8198.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/7c33f4bb-5827-4882-92cc-869fc1c934ca.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/85b4690b-fd72-408b-be84-eb0e07b8318c.webp",
+      "caption": "Transport de bois",
+      "alt": "Transport de bois"
+    },
+    {
+      "src": "photos/024ab080-da47-4b44-aa7e-19d2d7904874.webp",
+      "caption": "Évacuation de pare-chocs",
+      "alt": "Évacuation de pare-chocs"
+    },
+    {
+      "src": "photos/3dc346fe-5d94-456f-b55e-caba419e20cb.webp",
+      "caption": "Transport de véhicules",
+      "alt": "Transport de véhicules"
+    },
+    {
+      "src": "photos/863c4749-e15f-4632-bdc5-74d950d02a98.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/9e24d0b4-c665-49e6-abf2-423520f5e23d.webp",
+      "caption": "Transport de véhicules",
+      "alt": "Transport de véhicules"
+    },
+    {
+      "src": "photos/500e3d64-b04f-4165-9038-05114ff5929a.webp",
+      "caption": "Évacuation de DIB",
+      "alt": "Évacuation de DIB"
+    },
+    {
+      "src": "photos/0b256c16-74e8-4821-be37-7e9ac9c34b91.webp",
+      "caption": "Transport de véhicules",
+      "alt": "Transport de véhicules"
+    },
+    {
+      "src": "photos/f9355c22-cc0d-49c8-ab79-89c77ef4a060.webp",
+      "caption": "Centre de recyclage agréé",
+      "alt": "Centre de recyclage agréé"
+    },
+    {
+      "src": "photos/22873f9f-4bd4-45c8-84aa-9a14d05d0856.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/a280614f-a864-43eb-96c6-31b6269a1d81.webp",
+      "caption": "Transport de marchandises",
+      "alt": "Transport de marchandises"
+    },
+    {
+      "src": "photos/91523d1f-2d19-448c-b043-5199531be964.webp",
+      "caption": "Location de caisse frigorifique",
+      "alt": "Location de caisse frigorifique"
+    },
+    {
+      "src": "photos/881fa61a-7a13-4f49-a8df-9f0fdb61cf74.webp",
+      "caption": "Location de caisse frigorifique",
+      "alt": "Location de caisse frigorifique"
+    },
+    {
+      "src": "photos/dcf82f33-ef09-49fe-aaf6-d04ba0c547fa.webp",
+      "caption": "Location de bennes",
+      "alt": "Location de bennes"
+    },
+    {
+      "src": "photos/2331742f-bee8-4ace-9f25-b390f4242411.webp",
+      "caption": "Transport de véhicules",
+      "alt": "Transport de véhicules"
+    },
+    {
+      "src": "photos/028da773-6165-43b4-a4da-46f367f3ed52.webp",
+      "caption": "Évacuation de pneus ",
+      "alt": "Évacuation de pneus "
     }
   ],
   "contact": {
